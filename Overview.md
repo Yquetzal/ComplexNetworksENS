@@ -79,7 +79,7 @@ More generally, if you want to find data of interest, I provide here some [tips]
 There will be two grades given in this class:
 
 * A network analysis project.
-Your report must be handed in before December 13 , 23h59. A short presentation, followed by questions, will take place in the afternoon of December, 17th (40%)
+Your report must be handed in before December 13 , 23h59. A short presentation, followed by questions, will take place in the afternoon of **January, 7** (40%)
 You can work in groups of 2 or 3 students. You must clarify what each student has done (grades can be personnalized).
 You can find some examples of previous years' projects [there](https://cazabetremy.fr/Teaching/CN/example_projects), but this year you will be asked to favour open questions.
 
