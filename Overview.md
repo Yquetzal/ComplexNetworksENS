@@ -89,12 +89,12 @@ You can find some examples of previous years' projects [there](https://cazabetre
 Schedule of defense on Thursday, January 7, 2027
 Each slot is composed of 10 minutes of presentation (with slides) + 10 minutes of questions
 
-13h30 — Clément Beau, Simon Genevaux et Martin Guérin — Propagation des feux de forêt près de Bordeaux.
-13h55 — Esther Aubin-Leoni, Camille-Lucia Cathalan et Ambre Lesurtel — Modélisation de la propagation des feux en France.
-14h20 — Mathieu Absolut de La Gastine, Valentin Duda--Jouan et Agathe Saloux — Connectivité du réseau cyclable français.
-14h45 — Leïla Morard et Pauline Picard — Détection de communautés chez les éléphants de mer.
-15h10 — Noé Bugaud et Jean Schmitt — Réseaux d’interactions entre protéines et cancer du rein.
-15h35 — Paul Bouchaud — Détection de communautés de jeux vidéo à partir des avis Steam.
-16h00 — Ilan Bénichou et Marc-Antoine Carpentier — Reconstruction des flux origine-destination dans les réseaux de vélos en libre-service.
+- 13h30 — Clément Beau, Simon Genevaux et Martin Guérin — Propagation des feux de forêt près de Bordeaux.
+- 13h55 — Esther Aubin-Leoni, Camille-Lucia Cathalan et Ambre Lesurtel — Modélisation de la propagation des feux en France.
+- 14h20 — Mathieu Absolut de La Gastine, Valentin Duda--Jouan et Agathe Saloux — Connectivité du réseau cyclable français.
+- 14h45 — Leïla Morard et Pauline Picard — Détection de communautés chez les éléphants de mer.
+- 15h10 — Noé Bugaud et Jean Schmitt — Réseaux d’interactions entre protéines et cancer du rein.
+- 15h35 — Paul Bouchaud — Détection de communautés de jeux vidéo à partir des avis Steam.
+- 16h00 — Ilan Bénichou et Marc-Antoine Carpentier — Reconstruction des flux origine-destination dans les réseaux de vélos en libre-service.
 
 
