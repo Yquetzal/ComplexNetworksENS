@@ -81,4 +81,20 @@ Your report must be handed in before December 13 , 23h59. A short presentation, 
 You can work in groups of 2 or 3 students. You must clarify what each student has done (grades can be personnalized).
 You can find some examples of previous years' projects [there](https://cazabetremy.fr/Teaching/CN/example_projects), but this year you will be asked to favour open questions.
 
-* A final Exam (60%). All documents allowed (no computers). This exam covers classes by all teachers. You can find an exam from a previous year [there](http://cazabetremy.fr/Teaching/CN/Exams_2022.pdf). Note that the program was not exactly the same, but it gives an idea of the kind of questions you can have on my part.
+* A final Exam (60%). 2 double-sided pages allowed (no computers). This exam covers classes by all teachers. You can find an exam from a previous year [there](http://cazabetremy.fr/Teaching/CN/Exams_2022.pdf). Note that the program was not exactly the same, but it gives an idea of the kind of questions you can have on my part.
+
+------
+
+## Project defense
+Schedule of defense on Thursday, January 7, 2027
+Each slot is composed of 10 minutes of presentation (with slides) + 10 minutes of questions
+
+13h30 — Clément Beau, Simon Genevaux et Martin Guérin — Propagation des feux de forêt près de Bordeaux.
+13h55 — Esther Aubin-Leoni, Camille-Lucia Cathalan et Ambre Lesurtel — Modélisation de la propagation des feux en France.
+14h20 — Mathieu Absolut de La Gastine, Valentin Duda--Jouan et Agathe Saloux — Connectivité du réseau cyclable français.
+14h45 — Leïla Morard et Pauline Picard — Détection de communautés chez les éléphants de mer.
+15h10 — Noé Bugaud et Jean Schmitt — Réseaux d’interactions entre protéines et cancer du rein.
+15h35 — Paul Bouchaud — Détection de communautés de jeux vidéo à partir des avis Steam.
+16h00 — Ilan Bénichou et Marc-Antoine Carpentier — Reconstruction des flux origine-destination dans les réseaux de vélos en libre-service.
+
+
