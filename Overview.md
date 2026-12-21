@@ -41,7 +41,7 @@ There are 24h of lectures and 8h of practicals. The course is given in English, 
 | 7 | 24/11 | 10h15-12h15 | Lecture: Spin networks + beginning of tutorial 1 (spin network)        | Alexandre Nicolas       | [Slides B1](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/ComplexNetworks_B1.pdf) [TD_B1](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B1_spin_networks.ipynb) (Jupyter lab) |
 | 8 | 01/12 | 15h45-17h45 | Tutorial 2: Propagation of an epidemic on a network + Flow networks 1        | Alexandre Nicolas       |  [Slides B2](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/CoursB2.pdf) [TD_B2](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B2_epidemics.ipynb)|
 | 9 | 17/12 | 13h30-15h00 |  Lecture: Flow networks 2 + Tutorial 3    | Alexandre Nicolas      |  [TD_B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B3.pdf) (QGIS) [Données pour le TD B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B3_Donnees.zip)|
-| 10-11 | 17/12 | 15h15-17h00 |  Lecture: Stochastic  dynamics on networks         | Alexandre Nicolas        | [Slides B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/CoursB3.pdf)  |
+| 10 | 17/12 | 15h15-17h00 |  Lecture: Stochastic  dynamics on networks         | Alexandre Nicolas        | [Slides B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/CoursB3.pdf)  |
 
 
 ## Practicals
