@@ -77,11 +77,14 @@ More generally, if you want to find data of interest, I provide here some [tips]
 There will be two grades given in this class:
 
 * **A network analysis project  (40%)**
-Your report must be handed in before December 13 , 23h59 (update: extended deadline!). A short presentation, followed by questions, will take place in the afternoon of **January, 7**
+
+Your report must be handed in before December 13 , 23h59 (update: extended deadline!).
 You can work in groups of 2 or 3 students. You must clarify what each student has done (grades can be personalized).
 You can find some examples of previous years' projects [there](https://cazabetremy.fr/Teaching/CN/example_projects), but this year you will be asked to favour open questions. Therefore, for this year (2026-2027), your work and your presentation should be articulated around a guiding question.
+The defences will take place in the afternoon of **January, 7**, with 10-minute presentations, followed by 10 minutes of questions. In the question time, you are encouraged to give concise, to-the-point answers. 
 
 * **A final Exam (60%)** (January, 7th in the morning)
+  
 2 double-sided printed or hand-written pages are allowed during the exam (no computers, smartphones, etc.). The scope of the exam covers all classes by all teachers. You can find an exam from a previous year [there](http://cazabetremy.fr/Teaching/CN/Exams_2022.pdf), but this may not reflect the updated contents covered this year: the program was not exactly the same; still, it gives an idea of the kind of questions you can have on my part.
 
 ------
