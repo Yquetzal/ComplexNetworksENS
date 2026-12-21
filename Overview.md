@@ -40,8 +40,8 @@ There are 24h of lectures and 8h of practicals. The course is given in English, 
 | 6 | 15/10  | 10h15-12h15    | -         | Pierre Borgnat        |  |
 | 7 | 24/11 | 10h15-12h15 | Lecture: Spin networks + beginning of tutorial 1 (spin network)        | Alexandre Nicolas       | [Slides B1](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/ComplexNetworks_B1.pdf) [TD_B1](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B1_spin_networks.ipynb) (Jupyter lab) |
 | 8 | 01/12 | 15h45-17h45 | Tutorial 2: Propagation of an epidemic on a network + Flow networks 1        | Alexandre Nicolas       |  [Slides B2](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/CoursB2.pdf) [TD_B2](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B2_epidemics.ipynb)|
-| 9 | 08/12 | 10h15-12h15 |  Lecture: Flow networks 2 + Tutorial 3    | Alexandre Nicolas      |  [TD_B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B3.pdf) (QGIS) [Données pour le TD B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B3_Donnees.zip)|
-| 10-11 | 17/12 | 14h00-18h00 |  Lecture: Stochastic  dynamics on networks         | Alexandre Nicolas        |  |
+| 9 | 17/12 | 13h30-15h00 |  Lecture: Flow networks 2 + Tutorial 3    | Alexandre Nicolas      |  [TD_B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B3.pdf) (QGIS) [Données pour le TD B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/TD/TD_B3_Donnees.zip)|
+| 10-11 | 17/12 | 15h15-17h00 |  Lecture: Stochastic  dynamics on networks         | Alexandre Nicolas        | [Slides B3](https://github.com/Yquetzal/ComplexNetworksENS/blob/main/CoursB3.pdf)  |
 
 
 ## Practicals
@@ -56,7 +56,7 @@ The practical sessions will mostly be dedicated to work on a project related to 
 
 | Day | Time | Room | Teacher | Topic | Resources |
 |-----|------|------|---------|-------|-----------|
-| 17/12 | 13h30-17h45 | F |  | Presentation of the project |  |
+| 07/01 | 13h30-16h25 | F |  | Presentations of the projects | 10-minute presentation, followed by a 10-minute question (Q&A) time  |
 
 
 -----
@@ -76,12 +76,13 @@ More generally, if you want to find data of interest, I provide here some [tips]
 
 There will be two grades given in this class:
 
-* A network analysis project.
-Your report must be handed in before December 13 , 23h59. A short presentation, followed by questions, will take place in the afternoon of **January, 7** (40%)
-You can work in groups of 2 or 3 students. You must clarify what each student has done (grades can be personnalized).
-You can find some examples of previous years' projects [there](https://cazabetremy.fr/Teaching/CN/example_projects), but this year you will be asked to favour open questions.
+* **A network analysis project  (40%)**
+Your report must be handed in before December 13 , 23h59 (update: extended deadline!). A short presentation, followed by questions, will take place in the afternoon of **January, 7**
+You can work in groups of 2 or 3 students. You must clarify what each student has done (grades can be personalized).
+You can find some examples of previous years' projects [there](https://cazabetremy.fr/Teaching/CN/example_projects), but this year you will be asked to favour open questions. Therefore, for this year (2026-2027), your work and your presentation should be articulated around a guiding question.
 
-* A final Exam (60%). 2 double-sided pages allowed (no computers). This exam covers classes by all teachers. You can find an exam from a previous year [there](http://cazabetremy.fr/Teaching/CN/Exams_2022.pdf). Note that the program was not exactly the same, but it gives an idea of the kind of questions you can have on my part.
+* **A final Exam (60%)** (January, 7th in the morning)
+2 double-sided printed or hand-written pages are allowed during the exam (no computers, smartphones, etc.). The scope of the exam covers all classes by all teachers. You can find an exam from a previous year [there](http://cazabetremy.fr/Teaching/CN/Exams_2022.pdf), but this may not reflect the updated contents covered this year: the program was not exactly the same; still, it gives an idea of the kind of questions you can have on my part.
 
 ------
 
